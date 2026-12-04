@@ -6,6 +6,7 @@ import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
 import QtQuick.Window as Window
 import org.kde.coreaddons as KCoreAddons
+import org.kde.config as KConfig
 import org.kde.guiaddons as KGuiAddons
 import org.kde.ki18n
 import org.kde.kquickcontrolsaddons as KQA
@@ -52,6 +53,10 @@ Kirigami.Page {
         enabled: player.playing
         reason: player.hasVideo ? KI18n.i18nc("Reason why we block screensaver/suspend", "Playing video")
                                 : KI18n.i18nc("Reason why we block suspend", "Playing audio")
+    }
+
+    KConfig.RecentFilesModel {
+        id: recentFilesModel
     }
 
     Kirigami.Action {
@@ -165,10 +170,15 @@ Please <link url="%1">contact the %2 developers</link> about this issue, or to f
     function openUrl(url : url) : void {
         playerPage.player.source = url
         playerPage.player.play()
+        recentFilesModel.addUrl(url)
     }
 
     WelcomeView {
+        anchors.centerIn: parent
+        model: recentFilesModel
         visible: !videoPage.hasSource
+
+        onUrlClicked: url => videoPage.openUrl(url)
     }
 
     DropArea {
@@ -457,6 +467,12 @@ Please <link url="%1">contact the %2 developers</link> about this issue, or to f
 
             stackedMode: parent.width < switchWidth
             player: player
+            recentFilesModel: recentFilesModel
+
+            // openUrl is delayed because it will add the url to recents, shuffling the recent
+            // files menu which confuses it and then doesn't close after clicking the entry.
+            onOpenRecentRequested: url => Qt.callLater(() => videoPage.openUrl(url))
+
             WheelHandler {
                 // Do not let the scroll direction be inverted by natural scrolling. It'd be weird to move down but the volume goes up.
                 invertible: false

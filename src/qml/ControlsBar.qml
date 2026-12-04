@@ -5,12 +5,15 @@ import QtQuick
 import QtQuick.Layouts
 import QtQuick.Templates as T
 import QtQuick.Controls as QQC2
+import org.kde.config as KConfig
 import org.kde.kirigami as Kirigami
 import QtMultimedia as Multimedia
 import org.kde.coreaddons as KCoreAddons
 
 OverlayPopup {
     id: toolbar
+    signal openRecentRequested(url : url)
+    required property KConfig.RecentFilesModel recentFilesModel
     readonly property bool anyMenusOpen: menuButton.menu.opened || volumeButton.popup.opened
     readonly property int leftRightOffset: Math.round(rightControls.implicitWidth - leftControls.implicitWidth) / 2
     property alias volumeButton: volumeButton
@@ -159,6 +162,43 @@ OverlayPopup {
                     icon.name: appWindow.openAction.icon.name
                     onTriggered: appWindow.openAction.trigger()
                     shortcut: appWindow.openAction.shortcut
+                }
+
+                QQC2.Menu {
+                    id: recentFilesMenu
+                    title: i18nc("@action:inmenu", "Recent Files")
+                    icon.name: "document-open-recent-symbolic"
+                    enabled: recentFilesInstantiator.count > 0
+
+                    Instantiator {
+                        id: recentFilesInstantiator
+                        model: toolbar.recentFilesModel
+                        delegate: QQC2.MenuItem {
+                            id: recentMenuItem
+                            required property url url
+                            required property string title
+                            required property string decoration
+                            required property string toolTip
+
+                            text: title
+                            icon.name: decoration
+
+                            onClicked: toolbar.openRecentRequested(url)
+
+                            QQC2.ToolTip.text: recentMenuItem.toolTip
+                        }
+
+                        onObjectAdded: (index, object) => recentFilesMenu.insertItem(index, object)
+                        onObjectRemoved: (index, object) => recentFilesMenu.removeItem(object)
+                    }
+
+                    QQC2.MenuSeparator { }
+
+                    QQC2.MenuItem {
+                        icon.name: "edit-clear-history-symbolic"
+                        text: i18nc("@action:button", "Clear Recent Files")
+                        onClicked: toolbar.recentFilesModel.clear()
+                    }
                 }
 
                 Kirigami.Action {
