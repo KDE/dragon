@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: dragonplayer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-04 01:01+0000\n"
-"PO-Revision-Date: 2026-01-02 11:44+0200\n"
+"PO-Revision-Date: 2026-11-05 17:02+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -119,20 +119,14 @@ msgid "Open…"
 msgstr "Avaa…"
 
 #: src/qml/PlayerPage.qml:53
-#, fuzzy
-#| msgctxt "Notification inhibition reason"
-#| msgid "Playing a video"
 msgctxt "Reason why we block screensaver/suspend"
 msgid "Playing video"
 msgstr "Toistetaan videota"
 
 #: src/qml/PlayerPage.qml:54
-#, fuzzy
-#| msgctxt "Notification inhibition reason"
-#| msgid "Playing a video"
 msgctxt "Reason why we block suspend"
 msgid "Playing audio"
-msgstr "Toistetaan videota"
+msgstr "Toistetaan ääntä"
 
 #: src/qml/PlayerPage.qml:59
 msgctxt "@action:button"

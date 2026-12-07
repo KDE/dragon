@@ -1,0 +1,214 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: dragonplayer\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-04 01:01+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: src/fileopen.cpp:84
+#, kde-format
+msgctxt "@title"
+msgid "Open Video File or Network Stream"
+msgstr "Video fayl yoki tarmoq oqimini oçiş"
+
+#: src/main.cpp:25
+#, kde-format
+msgid "Dragon Player"
+msgstr "Dragon Player"
+
+#: src/main.cpp:27
+#, kde-format
+msgid "A video player that has a usability focus"
+msgstr "Foydalaniş qulayligiga qaratilgan video pleyer"
+
+#: src/main.cpp:29
+#, kde-format
+msgid ""
+"Copyright 2006, Max Howell\n"
+"Copyright 2007, Ian Monroe\n"
+"Copyright 2022 Harald Sitter"
+msgstr ""
+"Mualliflik huquqi 2006, Max Howell\n"
+"Mualliflik huquqi 2007, Ian Monroe\n"
+"Mualliflik huquqi 2022 Harald Sitter"
+
+#: src/qml/ControlsBar.qml:130
+msgctxt "@action:button"
+msgid "Application Menu"
+msgstr "Ilovalar menyusi"
+
+#: src/qml/ControlsBar.qml:165
+msgctxt "@action:button stop playback"
+msgid "Stop"
+msgstr "Töxtatiş"
+
+#: src/qml/ControlsBar.qml:173
+msgctxt "@action:button"
+msgid "Unmute"
+msgstr "Ovozni yoqiş"
+
+#: src/qml/ControlsBar.qml:173
+msgctxt "@action:button"
+msgid "Mute"
+msgstr "Ovozni öçiriş"
+
+#: src/qml/ControlsBar.qml:183
+msgctxt "@action:button video subtitle"
+msgid "Subtitles"
+msgstr "Subtitrlar"
+
+#: src/qml/ControlsBar.qml:190
+msgctxt "@action:button selector for no subtitle"
+msgid "None"
+msgstr "Yöq"
+
+#: src/qml/ControlsBar.qml:200
+msgctxt ""
+"@action:button subtitle selector %1 is usually a language (e.g. chinese) and "
+"%2 is usually a subtitle (e.g. Traditional)"
+msgid "%1 [%2]"
+msgstr "%1 [%2]"
+
+#: src/qml/ControlsBar.qml:217
+msgctxt "@action:button track selector"
+msgid "Audio Track"
+msgstr "Audio trek"
+
+#: src/qml/ControlsBar.qml:232
+msgctxt "@action:button track selector"
+msgid "Video Track"
+msgstr "Video trek"
+
+#: src/qml/ControlsBar.qml:250
+msgctxt "@action opens about app page"
+msgid "About"
+msgstr "Haqida"
+
+#: src/qml/Main.qml:52
+msgctxt "@action:button open file dialog"
+msgid "Open…"
+msgstr "Oçiş…"
+
+#: src/qml/PlayerPage.qml:53
+msgctxt "Reason why we block screensaver/suspend"
+msgid "Playing video"
+msgstr "Video ijro etilmoqda"
+
+#: src/qml/PlayerPage.qml:54
+msgctxt "Reason why we block suspend"
+msgid "Playing audio"
+msgstr "Audio ijro etilmoqda"
+
+#: src/qml/PlayerPage.qml:59
+msgctxt "@action:button"
+msgid "Play"
+msgstr "Ijro"
+
+#: src/qml/PlayerPage.qml:59
+msgctxt "@action:button"
+msgid "Pause"
+msgstr "Pauza"
+
+#: src/qml/PlayerPage.qml:67
+msgctxt "@action:button"
+msgid "Exit Fullscreen"
+msgstr "Töliq ekrandan çiqiş"
+
+#: src/qml/PlayerPage.qml:67
+msgctxt "@action:button"
+msgid "Enter Fullscreen"
+msgstr "Töliq ekranga ötiş"
+
+#: src/qml/PlayerPage.qml:99
+msgctxt "@info %2 is the name of a distribution"
+msgid ""
+"Dragon Player only supports the QtMultimedia library’s “ffmpeg” backend, but "
+"a different one is currently in use.\n"
+"<nl/><nl/>\n"
+"Please <link url=\"%1\">contact the %2 developers</link> about this issue."
+msgstr ""
+"Dragon Player faqat QtMultimedia kutubxonasining “ffmpeg” tizimini qöllab-"
+"quvvatlaydi, biroq hozirda boşqa tizim işlatilmoqda.\n"
+"<nl/><nl/>\n"
+"Iltimos, bu muammo böyiça <link url=\"%1\">%2 dasturçilari bilan boğlaning</"
+"link>."
+
+#: src/qml/PlayerPage.qml:108
+msgctxt "@info"
+msgid ""
+"Not all video codecs are installed. Video playback support may be less "
+"reliable than expected.\n"
+"Please install codecs-extra by running:\n"
+"<para><command>flatpak install org.freedesktop.Platform.codecs-extra//25.08-"
+"extra</command></para>"
+msgstr ""
+"Barça video kodeklar örnatilmagan. Video ijrosi kutilganidan kamroq barqaror "
+"bölişi mumkin.\n"
+"Iltimos, quyidagi buyruqni bajarib codecs-extraʼni örnating:\n"
+"<para><command>flatpak install org.freedesktop.Platform.codecs-extra//25.08-"
+"extra</command></para>"
+
+#: src/qml/PlayerPage.qml:115
+msgctxt "@info %2 is the name of a distribution"
+msgid ""
+"Could not locate full support for the H.264 video codec; video playback "
+"support may be less reliable than expected.\n"
+"<nl/><nl/>\n"
+"Please <link url=\"%1\">contact the %2 developers</link> about this issue, "
+"or to find out how to install the missing video codecs."
+msgstr ""
+"H.264 video kodeki uçun töliq qöllab-quvvatlov topilmadi; video ijrosi "
+"kutilganidan kamroq barqaror bölişi mumkin.\n"
+"<nl/><nl/>\n"
+"Iltimos, bu muammo böyiça yoki yetişmayotgan video kodeklarni qanday "
+"örnatişni biliş uçun <link url=\"%1\">%2 dasturçilari bilan boğlaning</link>."
+
+#: src/qml/PlayerPage.qml:401
+msgctxt ""
+"@info overlay on top of video. %1 is the amount of time played %2 is the "
+"total duration of the video"
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
+#: src/qml/VolumeButton.qml:31
+msgctxt "@action:button open volume slider popup"
+msgid "Show volume controls"
+msgstr "Ovoz balandligi boşqaruv elementlarini körsatiş"
+
+#: src/qml/WelcomeView.qml:16
+msgctxt "@title"
+msgid "Welcome to Dragon Player"
+msgstr "Dragon Playerʼga xuş kelibsiz"
+
+#: src/qml/WelcomeView.qml:17
+msgctxt "@info"
+msgid "Dragon Player is a simple video player. Open a video to get started:"
+msgstr "Dragon Player — oddiy video pleyer. Boşlaş uçun videoni oçing:"
+
+#: src/qml/WelcomeView.qml:20
+msgctxt "@action:button"
+msgid "Open Video File or Network Stream"
+msgstr "Video fayl yoki tarmoq oqimini oçiş"
