@@ -8,13 +8,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: dragonplayer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-04 01:01+0000\n"
-"PO-Revision-Date: 2026-11-28 14:31+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -64,7 +65,7 @@ msgstr ""
 #: src/qml/ControlsBar.qml:130
 msgctxt "@action:button"
 msgid "Application Menu"
-msgstr "Programmu izvēlne"
+msgstr "Programmas izvēlne"
 
 #: src/qml/ControlsBar.qml:165
 msgctxt "@action:button stop playback"
@@ -74,7 +75,7 @@ msgstr "Apturēt"
 #: src/qml/ControlsBar.qml:173
 msgctxt "@action:button"
 msgid "Unmute"
-msgstr "Noņemt klusumu"
+msgstr "Ieslēgt skaņu"
 
 #: src/qml/ControlsBar.qml:173
 msgctxt "@action:button"
@@ -170,11 +171,11 @@ msgid ""
 "<para><command>flatpak install org.freedesktop.Platform.codecs-extra//25.08-"
 "extra</command></para>"
 msgstr ""
-"Nav instalēti visi video kodeki, tāpēc video atskaņošana kādreiz var "
-"nedarboties.\n"
-"Instalējiet „codecs-extra“ palaižot:\n"
-"<para><command>flatpak install install org.freedesktop.Platform.codecs-"
-"extra//25.08-extra</command></para>"
+"Nav instalēti visi video kodeki, tāpēc video atskaņošana var būt mazāk "
+"uzticama.\n"
+"Instalējiet „codecs-extra“, palaižot:\n"
+"<para><command>flatpak install org.freedesktop.Platform.codecs-extra//25.08-"
+"extra</command></para>"
 
 #: src/qml/PlayerPage.qml:115
 msgctxt "@info %2 is the name of a distribution"
@@ -188,7 +189,7 @@ msgstr ""
 "Neizdevās atrast pilnu H.264 video kodeka atbalstu, tāpēc video atskaņošana "
 "var reizēm nedarboties.\n"
 "<nl/><nl/>\n"
-"Saistībā ar šo problēmu vai lai uzzinātu, kā ieinstalēt trūkstošos kodekus, "
+"Saistībā ar šo problēmu vai lai uzzinātu, kā instalēt trūkstošos kodekus, "
 "<link url=\"%1\">sazinieties ar „%2“ izstrādātājiem</link>."
 
 #: src/qml/PlayerPage.qml:401
@@ -206,7 +207,7 @@ msgstr "Rādīt skaļuma vadīklas"
 #: src/qml/WelcomeView.qml:16
 msgctxt "@title"
 msgid "Welcome to Dragon Player"
-msgstr "Paldies, ka izmantojat „Dragon Player“"
+msgstr "Laipni lūgti „Dragon Player“"
 
 #: src/qml/WelcomeView.qml:17
 msgctxt "@info"
