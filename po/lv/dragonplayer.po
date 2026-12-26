@@ -14,16 +14,16 @@ msgstr ""
 "Project-Id-Version: dragonplayer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-04 01:01+0000\n"
-"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -65,7 +65,7 @@ msgstr ""
 #: src/qml/ControlsBar.qml:130
 msgctxt "@action:button"
 msgid "Application Menu"
-msgstr "Programmas izvēlne"
+msgstr "Lietotnes izvēlne"
 
 #: src/qml/ControlsBar.qml:165
 msgctxt "@action:button stop playback"
@@ -207,7 +207,7 @@ msgstr "Rādīt skaļuma vadīklas"
 #: src/qml/WelcomeView.qml:16
 msgctxt "@title"
 msgid "Welcome to Dragon Player"
-msgstr "Laipni lūgti „Dragon Player“"
+msgstr "Laipni lūdzam „Dragon Player“"
 
 #: src/qml/WelcomeView.qml:17
 msgctxt "@info"
@@ -225,8 +225,6 @@ msgstr "Atvērt video datni vai tīkla straumi"
 #~ msgstr "„%1“ atbalsts"
 
 #, fuzzy
-#~| msgctxt "@option:check Volume of sound output"
-#~| msgid "Volume"
 #~ msgctxt "@action:button open volume slider popup"
 #~ msgid "Volume"
 #~ msgstr "Skaļums"
@@ -486,7 +484,6 @@ msgstr "Atvērt video datni vai tīkla straumi"
 #~ msgstr "&Automātiska"
 
 #, fuzzy
-#~| msgid "Play &Media..."
 #~ msgctxt "@action"
 #~ msgid "Play &Media..."
 #~ msgstr "&Atskaņot..."
@@ -495,19 +492,16 @@ msgstr "Atvērt video datni vai tīkla straumi"
 #~ msgstr "Ko jūs vēlaties atskaņot?"
 
 #, fuzzy
-#~| msgid "Play File..."
 #~ msgctxt "@action:button"
 #~ msgid "Play File..."
 #~ msgstr "Atskaņot failu..."
 
 #, fuzzy
-#~| msgid "Clear List"
 #~ msgctxt "@action"
 #~ msgid "Clear List"
 #~ msgstr "Attīrīt sarakstu"
 
 #, fuzzy
-#~| msgid "Remove Entry"
 #~ msgctxt "@action"
 #~ msgid "Remove Entry"
 #~ msgstr "Izņemt ierakstu"
@@ -518,7 +512,6 @@ msgstr "Atvērt video datni vai tīkla straumi"
 #~ msgstr "Neizdevās atrast šo failu. Vai izņemt to no repertuāra?"
 
 #, fuzzy
-#~| msgid "File not found"
 #~ msgctxt "@title:window"
 #~ msgid "File not found"
 #~ msgstr "Fails nav atrasts"
