@@ -167,7 +167,7 @@ msgid ""
 msgstr ""
 "Barça video kodeklar örnatilmagan. Video ijrosi kutilganidan kamroq barqaror "
 "bölişi mumkin.\n"
-"Iltimos, quyidagi buyruqni bajarib codecs-extraʼni örnating:\n"
+"Iltimos, quyidagi buyruqni bajarib codecs-extrani örnating:\n"
 "<para><command>flatpak install org.freedesktop.Platform.codecs-extra//25.08-"
 "extra</command></para>"
 
@@ -201,7 +201,7 @@ msgstr "Ovoz balandligi boşqaruv elementlarini körsatiş"
 #: src/qml/WelcomeView.qml:16
 msgctxt "@title"
 msgid "Welcome to Dragon Player"
-msgstr "Dragon Playerʼga xuş kelibsiz"
+msgstr "Dragon Playerga xuş kelibsiz"
 
 #: src/qml/WelcomeView.qml:17
 msgctxt "@info"
